@@ -1,0 +1,1 @@
+worker: python ticatactoe_telbot.py
